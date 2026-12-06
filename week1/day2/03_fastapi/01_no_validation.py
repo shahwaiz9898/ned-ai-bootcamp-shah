@@ -30,7 +30,7 @@ from fastapi import FastAPI
 # to clients request.
 app = FastAPI(title="Todo API (No Validation Yet)")
 
-todos: list[dict] = []
+todos: list[dict] = ['apple','nas']
 
 
 @app.get("/health")

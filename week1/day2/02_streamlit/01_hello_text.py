@@ -22,7 +22,7 @@ st.caption("Caption: great for small notes or timestamps.")
 
 st.code(
     """
-name = "Zafar Ali"
+name = "Shahwaiz"
 print("Hello", name)
 """,
     language="python",
