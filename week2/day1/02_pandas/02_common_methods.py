@@ -92,10 +92,10 @@ def demo_5_merge_with_json() -> None:
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
     demo_1_load_and_inspect()
-    # demo_2_loc_and_iloc()
-    # demo_3_filter_and_sort()
-    # demo_4_derived_cols_and_quality()
-    # demo_5_merge_with_json()
+    demo_2_loc_and_iloc()
+    demo_3_filter_and_sort()
+    demo_4_derived_cols_and_quality()
+    demo_5_merge_with_json()
 
 
 main()

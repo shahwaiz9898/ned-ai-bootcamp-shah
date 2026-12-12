@@ -108,10 +108,10 @@ def demo_4_cosine_similarity() -> None:
 
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
-    # demo_1_vectorized_math()
+    demo_1_vectorized_math()
     demo_2_loop_vs_numpy_benchmark()
-    # demo_3_vector_basics_2d()
-    # demo_4_cosine_similarity()
+    demo_3_vector_basics_2d()
+    demo_4_cosine_similarity()
 
 
 main()

@@ -137,16 +137,16 @@ def demo_4_indexing_and_masking() -> None:
     print("All RAM values (specs[:, 0]):", specs[:, 0])
 
     # Boolean masking: creates a True/False array, then keeps only the True items
-    budget_mask = np_prices < 150000
+    budget_mask = np_prices > 150000
     print("Boolean mask (< 150k PKR):", budget_mask)
     print("Filtered budget phones:   ", np_prices[budget_mask])
 
 
 def main() -> None:
     # Uncomment ONE demo at a time so terminal output stays clear:
-    # demo_1_list_vs_array()
-    # demo_2_shape_and_dtype()
-    # demo_3_2d_and_3d_tensors()
+    demo_1_list_vs_array()
+    demo_2_shape_and_dtype()
+    demo_3_2d_and_3d_tensors()
     demo_4_indexing_and_masking()
 
 

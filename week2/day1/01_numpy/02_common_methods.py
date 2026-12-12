@@ -105,10 +105,10 @@ def demo_5_argmax_and_where() -> None:
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
     demo_1_zeros_and_ones()
-    # demo_2_arange_and_linspace()
-    # demo_3_reshape()
-    # demo_4_stats_and_axis()
-    # demo_5_argmax_and_where()
+    demo_2_arange_and_linspace()
+    demo_3_reshape()
+    demo_4_stats_and_axis()
+    demo_5_argmax_and_where()
 
 
 main()

@@ -37,7 +37,7 @@ ORDER_LABELS = {
 
 raw_df = pd.read_csv(uploaded)
 with st.expander(f"Preview Raw Data ({len(raw_df)} rows — untouched)", expanded=False):
-    st.dataframe(raw_df.head(15).rename(columns=ORDER_LABELS), use_container_width=True, hide_index=True)
+    st.dataframe(raw_df.head(15).rename(columns=ORDER_LABELS), width="stretch", hide_index=True)
 
 if st.button("Run Cleaning Pipeline", type="primary"):
     with st.status("Running data cleaning pipeline...", expanded=True) as status:
@@ -79,7 +79,7 @@ if st.button("Run Cleaning Pipeline", type="primary"):
         st.subheader("Cleaned Output Preview")
         st.dataframe(
             cleaned_df.head(20).rename(columns=ORDER_LABELS),
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
             column_config={
                 "Order Date": st.column_config.DateColumn("Order Date", format="YYYY-MM-DD"),

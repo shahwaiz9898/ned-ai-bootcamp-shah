@@ -71,8 +71,8 @@ def demo_3_inspect_and_value_counts() -> None:
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
     demo_1_series()
-    # demo_2_dataframe_from_dict()
-    # demo_3_inspect_and_value_counts()
+    demo_2_dataframe_from_dict()
+    demo_3_inspect_and_value_counts()
 
 
 main()
