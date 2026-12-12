@@ -58,7 +58,7 @@ Everything **before** `:` is the Python expression; everything **after** `:` is 
    - Always write the trailing comma: `(ticket_id,)`.
 4. **Module imports & working directory (Class 3 & 4):**
    - Python resolves imports relative to the folder where you run `python` or `uvicorn`.
-   - If students get `ModuleNotFoundError: No module named 'app'`, check `pwd` first: they are likely one folder above or below `starter-repo/`.
+   - If students get `ModuleNotFoundError: No module named 'app'`, check `pwd` first: they are likely one folder above or below `08_class5_starter_repo/`.
 
 ---
 

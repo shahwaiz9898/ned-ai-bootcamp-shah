@@ -39,7 +39,7 @@
 | 12:25 - 13:00 | **Bind Streamlit -> FastAPI** | Demo + Check | `day2/streamlit/08_todo_step3_fastapi.py` calling `test/fastapi_todo_memory_05.py` |
 | 13:00 - 14:00 | Lunch & Prayer Break | | |
 | 14:00 - 14:40 | **SQLite Persistence & `.env`** | Demo | `day2/07_sqlite_basics.py` -> `day2/class4_ticket_api/` (same tests + UI, now persisted!) |
-| 14:40 - 16:30 | **Class 5:** TA-Led Integration Sprint | Sprint | `day2/CLASS-5-PROJECT-BRIEF.md` + `day2/starter-repo/` |
+| 14:40 - 16:30 | **Class 5:** TA-Led Integration Sprint | Sprint | `day2/CLASS-5-PROJECT-BRIEF.md` + `day2/08_class5_starter_repo/` |
 | 16:30 - 17:00 | Live Student Demos & Wrap-up | Demos | 4 to 5 quick 2-min demos + 100-pt rubric |
 
 ---
@@ -118,7 +118,7 @@
 
 ### Block 5: Class 5 Integration Sprint & Demos (Sunday 14:40 - 17:00)
 1. **Slides:** Show the last 2 slides of `module-01-day-2` (Starter Repo Baseline + 100-Point Rubric).
-2. **Hand off `day2/starter-repo/` + `day2/CLASS-5-PROJECT-BRIEF.md`:**
+2. **Hand off `day2/08_class5_starter_repo/` + `day2/CLASS-5-PROJECT-BRIEF.md`:**
    - Have students verify `pytest -v` shows **2 passed, 3 skipped** before editing anything.
    - TA leads troubleshooting (`venv`, tracebacks, `404` vs `422`, Git `.gitignore`), while students implement `update_ticket()` in `app/db.py`, `PATCH /tickets/{ticket_id}` in `app/main.py`, Streamlit status controls in `ui/streamlit_app.py`, and unskip/pass the 3 tests in `tests/test_tickets.py`.
 3. **Wrap-up Demos (16:30 - 17:00):** Pick 4 to 5 students/pairs for 2-minute live demos and score against the 100-point rubric (`Functionality 30%`, `Code Structure 20%`, `Tests & Validation 20%`, `Git & README 15%`, `Demo 15%`).

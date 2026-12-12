@@ -6,4 +6,5 @@ __pycache__/
 .pytest_cache/
 my_labs/
 sample_data/
+outputs/
 .DS_Store

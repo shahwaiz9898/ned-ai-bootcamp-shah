@@ -1,7 +1,7 @@
 # Class 5 Project Brief: Mini Task/Ticket Tracker API
 
 **Session:** Module 1, Class 5 (TA-Led Integration Sprint, Sunday 2:40 PM to 4:30 PM + Demos 4:30 PM to 5:00 PM)
-**Starter Repo:** `week1/day2/starter-repo/`
+**Starter Repo:** `week1/day2/08_class5_starter_repo/`
 
 ## Objective
 Combine Python functions/classes, SQLite persistence, FastAPI, Pydantic validation, Streamlit, `pytest`, and Git into one working full-stack application.
@@ -9,7 +9,7 @@ Combine Python functions/classes, SQLite persistence, FastAPI, Pydantic validati
 ---
 
 ## Setup Instructions
-1. Copy or clone the `starter-repo/` folder into your own working directory and initialize Git (`git init`, or push to your GitHub repo).
+1. Copy or clone the `08_class5_starter_repo/` folder into your own working directory and initialize Git (`git init`, or push to your GitHub repo).
 2. Create and activate a virtual environment:
    ```bash
    python -m venv .venv
