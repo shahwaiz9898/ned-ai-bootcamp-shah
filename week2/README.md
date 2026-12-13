@@ -75,8 +75,9 @@ week2/
         └── web/                             # Mini App 3 (Web UI): app.py (live charts + axis toggle)
 └── day2/                                    # Sunday: Classes 4 & 5 (SQL, ETL & NextWatch Sprint)
     ├── 01_sql_joins/                        # Class 4: SQLite basics, GROUP BY/HAVING, INNER vs LEFT JOIN
-    ├── 02_etl_pipeline/                     # Class 4: Repeatable Store ETL CLI + lab4_sql_etl.md
+    ├── 02_etl_pipeline/                     # Class 4: Repeatable Store ETL CLI, Web App & lab4_sql_etl.md
     ├── 03_nextwatch_starter/                # Class 5: NextWatch Starter Repo (etl/queries/recommender/app + pytest)
+    ├── 04_takehome_karachi_housing/         # Take-Home Exercise: Karachi Housing Finder starter + TODOs + pytest
     └── CLASS-5-PROJECT-BRIEF.md             # User story, acceptance criteria & PSEB rubric
 ```
 

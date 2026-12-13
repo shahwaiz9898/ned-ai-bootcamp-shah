@@ -1,5 +1,8 @@
 # Lab 3: YouTube Trending EDA & Chart Audit (Class 3)
 
+## Problem Statement
+> A Pakistani digital media agency wants to advise creators on which YouTube categories to focus on and what time of day to publish. A junior analyst shared a bar chart that zoomed the y-axis in at `120,000` instead of `0`, making Education (`~143k` avg views) look almost dead compared to Cricket (`~434k` avg views) even though Education has the highest viewer like rate (`8.7%`). Audit and fix the misleading chart, build two additional chart types, and deliver 3 evidence-based findings backed by exact numbers.
+
 **Goal:** Fix a misleading chart, produce three distinct, properly labeled chart types, and write three evidence-based findings.
 **Time Box:** 25 minutes.
 **Starting Point:** Run `04_eda_and_visualization/03_mini_youtube_eda.py` and open `week2/day1/04_eda_and_visualization/outputs/starter_misleading_bar.png` in VS Code.

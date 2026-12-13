@@ -1,5 +1,8 @@
 # Lab 2: Finish the Food Delivery Orders Cleaner (Class 2)
 
+## Problem Statement
+> A food delivery operations team receives daily order CSV files across Karachi, Lahore, and Islamabad. Their finance dashboard is reporting inflated revenue because the raw file has duplicate orders, inconsistent city codes (`"khi"`, `"KHI"`, `" karachi "`), broken prices (`"N/A"`, `-450`, `999,999`), and invalid ratings (`9.0`). Worse, a previous script used blind `df.dropna()` and accidentally deleted 84 valid unrated orders. Build a clean, auditable pipeline that outputs a trustworthy CSV and `quality_report.json` without losing valid revenue.
+
 **Goal:** Turn a deliberately messy CSV into a clean, validated dataset with a documented `quality_report.json` and zero silent data loss.
 **Time Box:** 25 minutes.
 **Starting Point:** Run `03_data_cleaning/03_mini_orders_cleaner.py` and read the 4 remaining issues printed at the bottom.

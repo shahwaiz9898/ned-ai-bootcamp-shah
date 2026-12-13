@@ -1,6 +1,9 @@
 # NextWatch — Class 5 Starter Repo
 
-Build an end-to-end **Movie Data Cleaning Pipeline, SQLite Analytics & NumPy Cosine-Similarity Recommender**.
+## Problem Statement
+> A streaming service receives messy weekly movie catalog (`movies_raw.json`) and user rating logs (`ratings_raw.csv`). Right now, broken genres (`" sci-fi "`, `"ACTION"`), an impossible future release year (`2099`), 140 duplicate user votes, and invalid ratings (`-1`, `0`, `10`) are corrupting their charts, while movies with just **1** lucky 5-star vote hijack the #1 spot on their leaderboard.
+>
+> Build a repeatable Python ETL pipeline that cleans and audits the data into SQLite without losing valid movies, fixes the low-vote ranking trap with SQL `HAVING`, surfaces unwatched movies with `LEFT JOIN`, powers a NumPy cosine-similarity "More Like This" recommender, and presents 3 honest charts + 3 evidence-based findings in Streamlit.
 
 ## Data Dictionary (`data/raw/`)
 - `movies_raw.json`: `movie_id`, `title`, `genre` (contains whitespace/casing typos), `release_year` (contains invalid `2099`), `vec` (7-number genre/mood feature vector).

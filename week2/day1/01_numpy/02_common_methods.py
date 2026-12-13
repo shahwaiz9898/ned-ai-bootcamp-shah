@@ -35,7 +35,7 @@ def demo_2_arange_and_linspace() -> None:
     # - Creating smooth x-axis points for plotting a curve (e.g., 100 points from 0 to 10)
     # - Testing ML probability thresholds (0%, 25%, 50%, 75%, 100% -> [0.0, 0.25, 0.5, 0.75, 1.0])
     # - Splitting a price/score range into equal buckets (bins) for histograms
-    print("np.linspace(0, 1, 5):", np.linspace(0, 1, 5))
+    print("np.linspace(0, 1, 8):", np.linspace(0, 1, 8))
 
 
 def demo_3_reshape() -> None:
@@ -104,10 +104,10 @@ def demo_5_argmax_and_where() -> None:
 
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
-    demo_1_zeros_and_ones()
-    demo_2_arange_and_linspace()
-    demo_3_reshape()
-    demo_4_stats_and_axis()
+    # demo_1_zeros_and_ones()
+    # demo_2_arange_and_linspace()
+    # demo_3_reshape()
+    # demo_4_stats_and_axis()
     demo_5_argmax_and_where()
 
 

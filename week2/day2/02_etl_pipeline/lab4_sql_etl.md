@@ -1,5 +1,8 @@
 # Lab 4: Extend the Store SQL & ETL Pipeline (Class 4)
 
+## Problem Statement
+> An online store has two separate files: a registered customer list (`customers.csv`) and messy daily order records (`orders_raw.csv`, containing duplicate order `O101` and an invalid `-500` price). The store owner wants an automated daily script that loads clean tables into SQLite, reports accurate revenue per city, lists repeat buyers (`2+` orders), and identifies signed-up customers who have never placed an order — without manual Excel work and without double-counting if the script runs twice.
+
 **Goal:** Practice SQLite `LEFT JOIN`, parameterized `HAVING`, and repeatable Python ETL outputs while preserving `data/raw/`.
 **Time Box:** 25 minutes.
 **Starting Point:** Run `01_sql_joins/01_sql_basics.py`, `01_sql_joins/02_sql_joins.py`, and `02_etl_pipeline/01_mini_store_etl.py`.

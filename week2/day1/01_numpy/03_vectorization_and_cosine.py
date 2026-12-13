@@ -58,8 +58,12 @@ def demo_3_vector_basics_2d() -> None:
     print("=== Demo 3: Vector Basics Practical (2D [x, y] Arrows) ===")
     # A vector is just an ordered list of numbers.
     # With 2 numbers [x, y], you can picture it as an arrow from (0, 0) to (x, y) on a chart.
+    # Note: ints like [3, 4] also work here, but floats (3.0, 4.0) are standard for vectors because
+    # division / unit vectors produce decimals ([0.6, 0.8]) and float64 avoids accidental int truncation.
     v = np.array([3.0, 4.0])   # x = 3, y = 4
     w = np.array([1.0, 2.0])   # x = 1, y = 2
+
+    print("Vector v:", v, "| Vector w:", w)
 
     # Vector addition: add matching positions (x + x, y + y).
     print("v + w =", v + w, "  ([3+1, 4+2] = [4, 6])")
@@ -71,7 +75,8 @@ def demo_3_vector_basics_2d() -> None:
     length_v = np.linalg.norm(v)
     print(f"Length of [3, 4]: sqrt(3^2 + 4^2) = sqrt(25) = {length_v:.1f}")
 
-    # Unit vector: divide a vector by its own length so it keeps the SAME direction with length = 1.0.
+    # Unit vector: shrink the arrow to length = 1.0 without changing its angle/ratio.
+    # [3, 4] (length 5) -> [0.6, 0.8] (length 1): both have the exact same 3:4 ratio (0.6/0.8 == 3/4).
     unit_v = v / length_v
     print(f"Unit vector of [3, 4]: {unit_v} (new length = {np.linalg.norm(unit_v):.1f})")
 
@@ -98,9 +103,16 @@ def cosine_similarity(a: np.ndarray, b: np.ndarray) -> float:
 def demo_4_cosine_similarity() -> None:
     print("=== Demo 4: Cosine Similarity on Phone Vectors ===")
     # Represent each phone as a 3-number feature vector: [ram_gb, battery_thousands_mah, camera_tens_mp]
-    phone_a = np.array([8.0, 5.0, 10.8])   # Redmi Note 13  (8 GB, 5000 mAh, 108 MP)
+    # WHY FLOATS (5.0 instead of 5000, 10.8 instead of 108)?
+    #   1. Scaling: divide battery by 1000 and camera by 10 so all 3 numbers sit on a similar scale (~1 to 11),
+    #      preventing raw battery (5000) from drowning out RAM (8) during cosine similarity:
+    #        - RAM (GB):      no change  -> 8 GB = 8.0,   4 GB = 4.0
+    #        - Battery (mAh): / 1000     -> 5000 / 1000 = 5.0,  3200 / 1000 = 3.2
+    #        - Camera (MP):   / 10       -> 108 / 10 = 10.8,    12 / 10 = 1.2
+    #   2. Decimals: scaled values like 3.2 and 10.8 need float64 (standard for ML vectors).
+    phone_a = np.array([8.0, 5.0, 10.8])   # Redmi Note 13   (8 GB, 5000/1000=5.0, 108/10=10.8)
     phone_b = np.array([8.0, 5.0, 10.8])   # Infinix Zero 30 (same spec balance -> 100% match)
-    phone_c = np.array([4.0, 3.2, 1.2])    # iPhone 13      (different spec balance -> lower match)
+    phone_c = np.array([4.0, 3.2, 1.2])    # iPhone 13       (4 GB, 3200/1000=3.2, 12/10=1.2 -> lower match)
 
     print(f"Phone A vs Phone B similarity: {cosine_similarity(phone_a, phone_b) * 100:.1f}%")
     print(f"Phone A vs Phone C similarity: {cosine_similarity(phone_a, phone_c) * 100:.1f}%")
@@ -108,10 +120,10 @@ def demo_4_cosine_similarity() -> None:
 
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
-    demo_1_vectorized_math()
-    demo_2_loop_vs_numpy_benchmark()
+    # demo_1_vectorized_math()
+    # demo_2_loop_vs_numpy_benchmark()
     demo_3_vector_basics_2d()
-    demo_4_cosine_similarity()
+    # demo_4_cosine_similarity()
 
 
 main()

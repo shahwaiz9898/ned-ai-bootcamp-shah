@@ -1,5 +1,8 @@
 # Lab 1: Extend the Interactive Smart Phone Finder (Class 1)
 
+## Problem Statement
+> A Pakistani phone retailer (like PriceOye) wants a **"Similar Phones"** feature on every product page: when a shopper views an expensive or out-of-stock phone (such as Samsung Galaxy S24), the app should automatically recommend the closest alternatives by specs and price, filterable by budget, while flagging messy catalog data early.
+
 **Goal:** Practice loading CSV/JSON with Pandas, adding derived columns, filtering, and extending an interactive menu-driven NumPy cosine-similarity CLI.
 **Time Box:** 20 to 25 minutes.
 **Starting Point:** Run `01_numpy/01_`..`03_`, `02_pandas/01_series_and_dataframe.py`, `02_pandas/02_common_methods.py`, and `02_pandas/03_mini_phone_finder.py` first.

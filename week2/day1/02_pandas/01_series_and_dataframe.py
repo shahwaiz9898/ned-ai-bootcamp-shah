@@ -28,7 +28,7 @@ def demo_1_series() -> None:
         index=["Samsung A15", "Redmi Note 13", "Samsung A55", "Samsung S24"],
         name="price_pkr",
     )
-    print(prices)
+    print("Series:\n", prices.to_string(index=True))
     # Because rows are labeled, you can look up a value by its label (just like a Python dict):
     print("\nLookup by label -> prices['Redmi Note 13']:", prices["Redmi Note 13"])
     print(f"dtype: {prices.dtype} | mean: PKR {prices.mean():,.0f} | max: PKR {prices.max():,}")
@@ -61,17 +61,17 @@ def demo_3_inspect_and_value_counts() -> None:
         "ram_gb": [6, 8, 8, 8, 6],
     })
     # head(n): preview the first n rows (default 5) so you don't flood your terminal.
-    print("Top 3 rows (head(3)):\n", df.head(3).to_string(index=False))
+    #print("Top 3 rows (head(3)):\n", df.head(3).to_string(index=False))
     # describe(): instant stats (count, mean, std, min, 25%/50%/75% percentiles, max) for numeric columns.
-    print("\nNumeric summary (describe()):\n", df.describe().round(1).to_string())
+    #print("\nNumeric summary (describe()):\n", df.describe().round(1).to_string())
     # value_counts(): count how many times each category appears (great for spotting typos/imbalance).
     print("\nBrand counts (value_counts()):\n", df["brand"].value_counts().to_string())
 
 
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
-    demo_1_series()
-    demo_2_dataframe_from_dict()
+    # demo_1_series()
+    # demo_2_dataframe_from_dict()
     demo_3_inspect_and_value_counts()
 
 

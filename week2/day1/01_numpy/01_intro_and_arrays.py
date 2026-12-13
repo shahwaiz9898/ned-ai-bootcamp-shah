@@ -67,12 +67,12 @@ def demo_2_shape_and_dtype() -> None:
     print("np_prices:", np_prices)
     print("shape:", np_prices.shape, "| ndim:", np_prices.ndim, "| dtype:", np_prices.dtype)
 
-    # mixed_float = np.array([10, 20.5, 30])                     # Widens to float64 so .5 is not lost
-    # mixed_str = np.array([49999, 54999, "299999"])             # Silently turns ALL into strings!
-    # fixed_int = np.array([49999, 54999, "299999"], dtype=int)  # Explicit dtype converts safely
-    # print("int + float ->", mixed_float, "| dtype:", mixed_float.dtype)
-    # print("int + str   ->", mixed_str,   "| dtype:", mixed_str.dtype, "(math would fail!)")
-    # print("explicit int->", fixed_int,   "| dtype:", fixed_int.dtype)
+    mixed_float = np.array([10, 20.5, 30])                     # Widens to float64 so .5 is not lost
+    mixed_str = np.array([49999, 54999, "299999"])             # Silently turns ALL into strings!
+    fixed_int = np.array([49999, 54999, "299999"], dtype=int)  # Explicit dtype converts safely
+    print("int + float ->", mixed_float, "| dtype:", mixed_float.dtype)
+    print("int + str   ->", mixed_str,   "| dtype:", mixed_str.dtype, "(math would fail!)")
+    print("explicit int->", fixed_int,   "| dtype:", fixed_int.dtype)
 
 
 def demo_3_2d_and_3d_tensors() -> None:
