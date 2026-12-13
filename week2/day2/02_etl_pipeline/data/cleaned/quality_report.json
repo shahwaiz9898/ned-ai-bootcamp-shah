@@ -1,0 +1,9 @@
+{
+  "customers_loaded": 7,
+  "raw_orders": 12,
+  "duplicates_removed": 1,
+  "invalid_prices_removed": 1,
+  "clean_orders_loaded": 10,
+  "sqlite_db": "store.db",
+  "summary_csv": "city_revenue_summary.csv"
+}

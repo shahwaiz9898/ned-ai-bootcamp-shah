@@ -1,0 +1,1502 @@
+[
+  {
+    "movie_id": "N001",
+    "title": "Neon Garden",
+    "genre": "Action",
+    "release_year": 2021,
+    "vec": [
+      0.6,
+      0.9,
+      0.4,
+      0.3,
+      0.4,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N002",
+    "title": "Golden Code",
+    "genre": "Comedy",
+    "release_year": 2019,
+    "vec": [
+      0.0,
+      0.3,
+      0.5,
+      0.0,
+      0.9,
+      0.4,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N003",
+    "title": "Silent Voyage",
+    "genre": "SciFi",
+    "release_year": 1992,
+    "vec": [
+      0.8,
+      0.3,
+      0.7,
+      0.6,
+      0.0,
+      0.9,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N004",
+    "title": "Endless Witness",
+    "genre": "Comedy",
+    "release_year": 1985,
+    "vec": [
+      0.2,
+      0.1,
+      0.5,
+      0.2,
+      1.0,
+      0.1,
+      0.2
+    ]
+  },
+  {
+    "movie_id": "N005",
+    "title": "Midnight Harbor",
+    "genre": "thriller",
+    "release_year": 1985,
+    "vec": [
+      0.5,
+      0.8,
+      0.4,
+      1.0,
+      0.0,
+      0.6,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N006",
+    "title": "Frozen Kingdom",
+    "genre": " comedy ",
+    "release_year": 2023,
+    "vec": [
+      0.0,
+      0.2,
+      0.1,
+      0.3,
+      1.0,
+      0.4,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N007",
+    "title": "Crimson Orbit",
+    "genre": "Sci-Fi",
+    "release_year": 2099,
+    "vec": [
+      1.0,
+      0.7,
+      0.8,
+      0.5,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "N008",
+    "title": "Last Circuit",
+    "genre": " THRILLER ",
+    "release_year": 1989,
+    "vec": [
+      0.5,
+      0.6,
+      0.3,
+      1.0,
+      0.2,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N009",
+    "title": "Endless Code",
+    "genre": " THRILLER ",
+    "release_year": 1998,
+    "vec": [
+      0.5,
+      0.7,
+      0.6,
+      1.0,
+      0.0,
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N010",
+    "title": "Golden Voyage",
+    "genre": "Thriller",
+    "release_year": 1992,
+    "vec": [
+      0.2,
+      0.4,
+      0.3,
+      1.0,
+      0.0,
+      0.2,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N011",
+    "title": "Shadow Protocol",
+    "genre": " action",
+    "release_year": 1989,
+    "vec": [
+      0.6,
+      1.0,
+      0.1,
+      0.3,
+      0.3,
+      0.4,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N012",
+    "title": "Savage River",
+    "genre": "COMEDY",
+    "release_year": 2015,
+    "vec": [
+      0.0,
+      0.3,
+      0.3,
+      0.0,
+      1.0,
+      0.1,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N013",
+    "title": "Distant Witness",
+    "genre": " sci-fi ",
+    "release_year": 1991,
+    "vec": [
+      0.8,
+      0.6,
+      0.8,
+      0.4,
+      0.0,
+      0.9,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N014",
+    "title": "Golden Echo",
+    "genre": "Drama",
+    "release_year": 2014,
+    "vec": [
+      0.0,
+      0.4,
+      1.0,
+      0.7,
+      0.2,
+      0.1,
+      0.9
+    ]
+  },
+  {
+    "movie_id": "N015",
+    "title": "Falling Signal",
+    "genre": "SciFi",
+    "release_year": 2000,
+    "vec": [
+      0.8,
+      0.5,
+      0.5,
+      0.6,
+      0.0,
+      0.8,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "N016",
+    "title": "Wild River",
+    "genre": "Thriller",
+    "release_year": 2003,
+    "vec": [
+      0.3,
+      0.8,
+      0.7,
+      1.0,
+      0.1,
+      0.2,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N017",
+    "title": "Silent River",
+    "genre": "COMEDY",
+    "release_year": 2019,
+    "vec": [
+      0.0,
+      0.2,
+      0.1,
+      0.1,
+      1.0,
+      0.2,
+      0.1
+    ]
+  },
+  {
+    "movie_id": "N018",
+    "title": "Silent Station",
+    "genre": "Sci-Fi",
+    "release_year": 1996,
+    "vec": [
+      0.8,
+      0.3,
+      0.8,
+      0.6,
+      0.3,
+      0.9,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N019",
+    "title": "Golden Garden",
+    "genre": " comedy ",
+    "release_year": 1990,
+    "vec": [
+      0.1,
+      0.3,
+      0.3,
+      0.3,
+      0.9,
+      0.3,
+      0.2
+    ]
+  },
+  {
+    "movie_id": "N020",
+    "title": "Crimson Circuit",
+    "genre": " action",
+    "release_year": 2004,
+    "vec": [
+      0.4,
+      1.0,
+      0.5,
+      0.2,
+      0.3,
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N021",
+    "title": "Crimson Witness",
+    "genre": " action",
+    "release_year": 2017,
+    "vec": [
+      0.3,
+      1.0,
+      0.5,
+      0.6,
+      0.1,
+      0.3,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N022",
+    "title": "Burning Summer",
+    "genre": "Drama",
+    "release_year": 2024,
+    "vec": [
+      0.3,
+      0.4,
+      1.0,
+      0.6,
+      0.2,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N023",
+    "title": "Falling Storm",
+    "genre": "drama ",
+    "release_year": 1992,
+    "vec": [
+      0.3,
+      0.3,
+      0.8,
+      0.4,
+      0.1,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N024",
+    "title": "Silent Legacy",
+    "genre": "Comedy",
+    "release_year": 2016,
+    "vec": [
+      0.0,
+      0.5,
+      0.1,
+      0.2,
+      1.0,
+      0.0,
+      0.2
+    ]
+  },
+  {
+    "movie_id": "N025",
+    "title": "Secret Garden",
+    "genre": "DRAMA",
+    "release_year": 1995,
+    "vec": [
+      0.2,
+      0.2,
+      1.0,
+      0.3,
+      0.0,
+      0.5,
+      0.9
+    ]
+  },
+  {
+    "movie_id": "N026",
+    "title": "Crimson Empire",
+    "genre": "SciFi",
+    "release_year": 2008,
+    "vec": [
+      1.0,
+      0.3,
+      0.4,
+      0.5,
+      0.3,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "N027",
+    "title": "Endless Protocol",
+    "genre": "Action",
+    "release_year": 2000,
+    "vec": [
+      0.5,
+      0.9,
+      0.3,
+      0.6,
+      0.4,
+      0.6,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N028",
+    "title": "Neon Voyage",
+    "genre": "Action",
+    "release_year": 1996,
+    "vec": [
+      0.6,
+      0.8,
+      0.4,
+      0.3,
+      0.4,
+      0.7,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N029",
+    "title": "Shadow Witness",
+    "genre": "drama ",
+    "release_year": 1995,
+    "vec": [
+      0.2,
+      0.0,
+      1.0,
+      0.7,
+      0.1,
+      0.5,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N030",
+    "title": "Savage Garden",
+    "genre": "ACTION",
+    "release_year": 1999,
+    "vec": [
+      0.2,
+      0.8,
+      0.2,
+      0.6,
+      0.4,
+      0.4,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N031",
+    "title": "Wild Orbit",
+    "genre": " comedy ",
+    "release_year": 2006,
+    "vec": [
+      0.3,
+      0.1,
+      0.5,
+      0.0,
+      1.0,
+      0.1,
+      0.1
+    ]
+  },
+  {
+    "movie_id": "N032",
+    "title": "Crimson Voyage",
+    "genre": "DRAMA",
+    "release_year": 2005,
+    "vec": [
+      0.1,
+      0.4,
+      0.8,
+      0.7,
+      0.0,
+      0.1,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N033",
+    "title": "Electric Mirror",
+    "genre": " comedy ",
+    "release_year": 2099,
+    "vec": [
+      0.0,
+      0.1,
+      0.4,
+      0.0,
+      0.9,
+      0.4,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N034",
+    "title": "Falling Empire",
+    "genre": "COMEDY",
+    "release_year": 2004,
+    "vec": [
+      0.2,
+      0.2,
+      0.4,
+      0.1,
+      0.8,
+      0.3,
+      0.2
+    ]
+  },
+  {
+    "movie_id": "N035",
+    "title": "Midnight Signal",
+    "genre": "ACTION",
+    "release_year": 2024,
+    "vec": [
+      0.4,
+      1.0,
+      0.5,
+      0.3,
+      0.1,
+      0.6,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N036",
+    "title": "Silent Horizon",
+    "genre": " THRILLER ",
+    "release_year": 2013,
+    "vec": [
+      0.3,
+      0.5,
+      0.5,
+      1.0,
+      0.1,
+      0.2,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N037",
+    "title": "Hidden Empire",
+    "genre": " comedy ",
+    "release_year": 2006,
+    "vec": [
+      0.0,
+      0.5,
+      0.2,
+      0.0,
+      1.0,
+      0.0,
+      0.1
+    ]
+  },
+  {
+    "movie_id": "N038",
+    "title": "Shadow Code",
+    "genre": "COMEDY",
+    "release_year": 1989,
+    "vec": [
+      0.1,
+      0.5,
+      0.3,
+      0.2,
+      0.9,
+      0.1,
+      0.1
+    ]
+  },
+  {
+    "movie_id": "N039",
+    "title": "Savage Echo",
+    "genre": "Sci-Fi",
+    "release_year": 1991,
+    "vec": [
+      1.0,
+      0.4,
+      0.8,
+      0.7,
+      0.1,
+      0.9,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "N040",
+    "title": "Lost Orbit",
+    "genre": " THRILLER ",
+    "release_year": 1993,
+    "vec": [
+      0.5,
+      0.7,
+      0.7,
+      1.0,
+      0.2,
+      0.6,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N041",
+    "title": "Endless Kingdom",
+    "genre": "COMEDY",
+    "release_year": 2012,
+    "vec": [
+      0.3,
+      0.3,
+      0.5,
+      0.2,
+      1.0,
+      0.1,
+      0.2
+    ]
+  },
+  {
+    "movie_id": "N042",
+    "title": "Last Witness",
+    "genre": "Drama",
+    "release_year": 2018,
+    "vec": [
+      0.1,
+      0.1,
+      1.0,
+      0.6,
+      0.1,
+      0.2,
+      0.9
+    ]
+  },
+  {
+    "movie_id": "N043",
+    "title": "Crimson Frontier",
+    "genre": "Action",
+    "release_year": 1994,
+    "vec": [
+      0.3,
+      1.0,
+      0.4,
+      0.2,
+      0.2,
+      0.5,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N044",
+    "title": "Lost Voyage",
+    "genre": "thriller",
+    "release_year": 2009,
+    "vec": [
+      0.5,
+      0.6,
+      0.6,
+      1.0,
+      0.1,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N045",
+    "title": "Savage Frontier",
+    "genre": "Drama",
+    "release_year": 2009,
+    "vec": [
+      0.3,
+      0.4,
+      1.0,
+      0.6,
+      0.2,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N046",
+    "title": "Savage Empire",
+    "genre": "DRAMA",
+    "release_year": 2012,
+    "vec": [
+      0.1,
+      0.1,
+      1.0,
+      0.6,
+      0.3,
+      0.5,
+      0.9
+    ]
+  },
+  {
+    "movie_id": "N047",
+    "title": "Iron Orbit",
+    "genre": " comedy ",
+    "release_year": 1986,
+    "vec": [
+      0.3,
+      0.3,
+      0.4,
+      0.0,
+      1.0,
+      0.4,
+      0.1
+    ]
+  },
+  {
+    "movie_id": "N048",
+    "title": "Golden Mirror",
+    "genre": "Thriller",
+    "release_year": 2005,
+    "vec": [
+      0.2,
+      0.5,
+      0.6,
+      0.9,
+      0.1,
+      0.6,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N049",
+    "title": "Iron Horizon",
+    "genre": "Thriller",
+    "release_year": 1986,
+    "vec": [
+      0.4,
+      0.4,
+      0.7,
+      0.9,
+      0.0,
+      0.6,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N050",
+    "title": "Lost River",
+    "genre": "ACTION",
+    "release_year": 1997,
+    "vec": [
+      0.6,
+      1.0,
+      0.2,
+      0.4,
+      0.0,
+      0.7,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N051",
+    "title": "Falling Mirror",
+    "genre": "drama ",
+    "release_year": 1995,
+    "vec": [
+      0.2,
+      0.4,
+      1.0,
+      0.6,
+      0.0,
+      0.2,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N052",
+    "title": "Frozen Station",
+    "genre": "COMEDY",
+    "release_year": 2009,
+    "vec": [
+      0.0,
+      0.4,
+      0.1,
+      0.2,
+      1.0,
+      0.0,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N053",
+    "title": "Broken Signal",
+    "genre": "Comedy",
+    "release_year": 1992,
+    "vec": [
+      0.2,
+      0.3,
+      0.1,
+      0.1,
+      1.0,
+      0.0,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N054",
+    "title": "Electric Station",
+    "genre": " THRILLER ",
+    "release_year": 2016,
+    "vec": [
+      0.1,
+      0.8,
+      0.6,
+      1.0,
+      0.1,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N055",
+    "title": "Distant Orbit",
+    "genre": "Drama",
+    "release_year": 2024,
+    "vec": [
+      0.3,
+      0.2,
+      1.0,
+      0.5,
+      0.3,
+      0.2,
+      0.9
+    ]
+  },
+  {
+    "movie_id": "N056",
+    "title": "Last Horizon",
+    "genre": "Drama",
+    "release_year": 2013,
+    "vec": [
+      0.0,
+      0.2,
+      1.0,
+      0.4,
+      0.0,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N057",
+    "title": "Iron Legacy",
+    "genre": "DRAMA",
+    "release_year": 2001,
+    "vec": [
+      0.0,
+      0.4,
+      1.0,
+      0.4,
+      0.0,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N058",
+    "title": "Golden Harbor",
+    "genre": "thriller",
+    "release_year": 2016,
+    "vec": [
+      0.3,
+      0.5,
+      0.5,
+      1.0,
+      0.0,
+      0.2,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N059",
+    "title": "Secret Signal",
+    "genre": "ACTION",
+    "release_year": 2004,
+    "vec": [
+      0.5,
+      0.9,
+      0.3,
+      0.3,
+      0.4,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N060",
+    "title": "Midnight Frontier",
+    "genre": "Drama",
+    "release_year": 2004,
+    "vec": [
+      0.0,
+      0.0,
+      0.8,
+      0.3,
+      0.2,
+      0.4,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N061",
+    "title": "Neon Empire",
+    "genre": "Thriller",
+    "release_year": 2002,
+    "vec": [
+      0.4,
+      0.8,
+      0.5,
+      0.9,
+      0.0,
+      0.2,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N062",
+    "title": "Falling River",
+    "genre": "drama ",
+    "release_year": 1985,
+    "vec": [
+      0.2,
+      0.0,
+      0.8,
+      0.3,
+      0.1,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N063",
+    "title": "Iron Kingdom",
+    "genre": "Sci-Fi",
+    "release_year": 1985,
+    "vec": [
+      1.0,
+      0.5,
+      0.6,
+      0.4,
+      0.0,
+      1.0,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N064",
+    "title": "Secret Station",
+    "genre": "Thriller",
+    "release_year": 2016,
+    "vec": [
+      0.1,
+      0.7,
+      0.3,
+      0.8,
+      0.0,
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N065",
+    "title": "Hidden Summer",
+    "genre": " comedy ",
+    "release_year": 2011,
+    "vec": [
+      0.2,
+      0.4,
+      0.2,
+      0.1,
+      1.0,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N066",
+    "title": "Broken Station",
+    "genre": "Drama",
+    "release_year": 2021,
+    "vec": [
+      0.2,
+      0.3,
+      1.0,
+      0.7,
+      0.1,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N067",
+    "title": "Broken Horizon",
+    "genre": "ACTION",
+    "release_year": 1996,
+    "vec": [
+      0.4,
+      0.8,
+      0.3,
+      0.5,
+      0.2,
+      0.3,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N068",
+    "title": "Crimson River",
+    "genre": " THRILLER ",
+    "release_year": 1989,
+    "vec": [
+      0.4,
+      0.8,
+      0.6,
+      1.0,
+      0.1,
+      0.6,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N069",
+    "title": "Midnight Storm",
+    "genre": "ACTION",
+    "release_year": 1994,
+    "vec": [
+      0.6,
+      1.0,
+      0.1,
+      0.2,
+      0.1,
+      0.6,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N070",
+    "title": "Shadow Signal",
+    "genre": "thriller",
+    "release_year": 1992,
+    "vec": [
+      0.3,
+      0.5,
+      0.5,
+      0.9,
+      0.0,
+      0.4,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N071",
+    "title": "Savage Storm",
+    "genre": "DRAMA",
+    "release_year": 2023,
+    "vec": [
+      0.0,
+      0.0,
+      1.0,
+      0.7,
+      0.2,
+      0.5,
+      0.9
+    ]
+  },
+  {
+    "movie_id": "N072",
+    "title": "Golden Circuit",
+    "genre": "DRAMA",
+    "release_year": 2021,
+    "vec": [
+      0.0,
+      0.3,
+      1.0,
+      0.6,
+      0.4,
+      0.1,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N073",
+    "title": "Shadow Legacy",
+    "genre": " THRILLER ",
+    "release_year": 1990,
+    "vec": [
+      0.3,
+      0.6,
+      0.4,
+      0.8,
+      0.0,
+      0.4,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N074",
+    "title": "Endless Circuit",
+    "genre": "Thriller",
+    "release_year": 2020,
+    "vec": [
+      0.1,
+      0.4,
+      0.4,
+      0.8,
+      0.1,
+      0.6,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N075",
+    "title": "Electric Voyage",
+    "genre": "COMEDY",
+    "release_year": 2014,
+    "vec": [
+      0.1,
+      0.1,
+      0.2,
+      0.2,
+      1.0,
+      0.3,
+      0.2
+    ]
+  },
+  {
+    "movie_id": "N076",
+    "title": "Iron Protocol",
+    "genre": " action",
+    "release_year": 2003,
+    "vec": [
+      0.4,
+      1.0,
+      0.1,
+      0.6,
+      0.3,
+      0.4,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N077",
+    "title": "Hidden Horizon",
+    "genre": "SciFi",
+    "release_year": 2020,
+    "vec": [
+      1.0,
+      0.4,
+      0.8,
+      0.4,
+      0.3,
+      1.0,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N078",
+    "title": "Iron Mirror",
+    "genre": "COMEDY",
+    "release_year": 2002,
+    "vec": [
+      0.1,
+      0.3,
+      0.3,
+      0.1,
+      0.8,
+      0.0,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N079",
+    "title": "Iron Empire",
+    "genre": "ACTION",
+    "release_year": 1989,
+    "vec": [
+      0.3,
+      1.0,
+      0.3,
+      0.6,
+      0.2,
+      0.7,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N080",
+    "title": "Crimson Garden",
+    "genre": " comedy ",
+    "release_year": 2022,
+    "vec": [
+      0.3,
+      0.3,
+      0.1,
+      0.1,
+      0.9,
+      0.2,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N081",
+    "title": "Frozen River",
+    "genre": "drama ",
+    "release_year": 2099,
+    "vec": [
+      0.3,
+      0.1,
+      0.9,
+      0.7,
+      0.2,
+      0.2,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N082",
+    "title": "Broken River",
+    "genre": " THRILLER ",
+    "release_year": 1994,
+    "vec": [
+      0.3,
+      0.4,
+      0.5,
+      1.0,
+      0.2,
+      0.6,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N083",
+    "title": "Falling Circuit",
+    "genre": " THRILLER ",
+    "release_year": 1985,
+    "vec": [
+      0.4,
+      0.6,
+      0.6,
+      0.8,
+      0.0,
+      0.6,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N084",
+    "title": "Hidden Garden",
+    "genre": " THRILLER ",
+    "release_year": 1990,
+    "vec": [
+      0.5,
+      0.8,
+      0.7,
+      0.9,
+      0.0,
+      0.5,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N085",
+    "title": "Distant Legacy",
+    "genre": "Sci-Fi",
+    "release_year": 2024,
+    "vec": [
+      0.8,
+      0.6,
+      0.8,
+      0.8,
+      0.2,
+      0.9,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N086",
+    "title": "Savage Orbit",
+    "genre": " THRILLER ",
+    "release_year": 1995,
+    "vec": [
+      0.4,
+      0.8,
+      0.3,
+      1.0,
+      0.0,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "N087",
+    "title": "Neon Horizon",
+    "genre": " THRILLER ",
+    "release_year": 2021,
+    "vec": [
+      0.4,
+      0.4,
+      0.3,
+      1.0,
+      0.0,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "movie_id": "N088",
+    "title": "Electric River",
+    "genre": "Action",
+    "release_year": 1999,
+    "vec": [
+      0.4,
+      0.9,
+      0.2,
+      0.2,
+      0.4,
+      0.7,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N089",
+    "title": "Savage Witness",
+    "genre": "SCI-FI",
+    "release_year": 2013,
+    "vec": [
+      1.0,
+      0.7,
+      0.5,
+      0.8,
+      0.2,
+      0.9,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N090",
+    "title": "Frozen Summer",
+    "genre": "thriller",
+    "release_year": 1991,
+    "vec": [
+      0.2,
+      0.6,
+      0.5,
+      1.0,
+      0.0,
+      0.6,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N091",
+    "title": "Secret Kingdom",
+    "genre": " sci-fi ",
+    "release_year": 2021,
+    "vec": [
+      1.0,
+      0.6,
+      0.8,
+      0.8,
+      0.2,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "N092",
+    "title": "Endless Storm",
+    "genre": "Comedy",
+    "release_year": 2007,
+    "vec": [
+      0.0,
+      0.1,
+      0.2,
+      0.2,
+      1.0,
+      0.3,
+      0.1
+    ]
+  },
+  {
+    "movie_id": "N093",
+    "title": "Lost Protocol",
+    "genre": " sci-fi ",
+    "release_year": 2004,
+    "vec": [
+      1.0,
+      0.3,
+      0.5,
+      0.4,
+      0.3,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N094",
+    "title": "Broken Storm",
+    "genre": "ACTION",
+    "release_year": 2019,
+    "vec": [
+      0.6,
+      0.9,
+      0.3,
+      0.3,
+      0.0,
+      0.7,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N095",
+    "title": "Crimson Code",
+    "genre": "DRAMA",
+    "release_year": 1992,
+    "vec": [
+      0.1,
+      0.0,
+      1.0,
+      0.4,
+      0.3,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "movie_id": "N096",
+    "title": "Savage Horizon",
+    "genre": "DRAMA",
+    "release_year": 1990,
+    "vec": [
+      0.2,
+      0.0,
+      1.0,
+      0.5,
+      0.3,
+      0.4,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "N097",
+    "title": "Lost Empire",
+    "genre": "DRAMA",
+    "release_year": 1991,
+    "vec": [
+      0.2,
+      0.2,
+      1.0,
+      0.7,
+      0.1,
+      0.4,
+      0.8
+    ]
+  },
+  {
+    "movie_id": "N098",
+    "title": "Wild Kingdom",
+    "genre": " THRILLER ",
+    "release_year": 2004,
+    "vec": [
+      0.4,
+      0.4,
+      0.3,
+      0.8,
+      0.2,
+      0.2,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N099",
+    "title": "Frozen Code",
+    "genre": "ACTION",
+    "release_year": 2009,
+    "vec": [
+      0.4,
+      1.0,
+      0.4,
+      0.6,
+      0.2,
+      0.6,
+      0.4
+    ]
+  },
+  {
+    "movie_id": "N100",
+    "title": "Broken Legacy",
+    "genre": "SciFi",
+    "release_year": 2016,
+    "vec": [
+      1.0,
+      0.7,
+      0.5,
+      0.7,
+      0.0,
+      0.9,
+      0.7
+    ]
+  }
+]

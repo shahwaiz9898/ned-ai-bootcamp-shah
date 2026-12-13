@@ -63,7 +63,7 @@ display_summary = category_summary.rename(columns={
 })
 st.dataframe(
     display_summary,
-    use_container_width=True,
+    width="stretch",
     hide_index=True,
     column_config={
         "Videos": st.column_config.NumberColumn("Videos", format="localized"),
@@ -83,6 +83,13 @@ if not use_honest_axis:
         "charts can lie. In reality Cricket (~434k) is only **~3x** bigger than Education (~143k), "
         "but zooming in makes Cricket look **~14x** taller! Flip the switch ON to fix the y-axis back to 0."
     )
+
+# LAB 3 - Task 1: One-sentence explanation of the misleading chart
+st.info(
+    "**Task 1 answer:** Starting the y-axis at 120,000 instead of 0 cuts off the bottom of every bar, "
+    "so Education's bar shrinks to almost nothing and Cricket looks ~14x bigger, even though it really "
+    "gets only ~3x more average views."
+)
 
 # Split the page into 3 equal side-by-side columns (one chart per column)
 sns.set_theme(style="whitegrid")
@@ -118,12 +125,18 @@ with bar_col:
 
 with scatter_col:
     st.markdown("**2. Scatter Plot: Views vs Likes**")
+    # LAB 3 - Task 3: Category filter (pick 1, 2, or all categories to compare)
+    all_categories = sorted(videos_df["category"].unique().tolist())
+    chosen_categories = st.multiselect("Filter Scatter Plot Categories", all_categories, default=all_categories)
+    # .isin(list) -> True if the row's category is one of the chosen ones
+    filtered_videos = videos_df[videos_df["category"].isin(chosen_categories)]
     fig, ax = plt.subplots(figsize=(5.5, 4))
-    sns.scatterplot(data=videos_df, x="views", y="likes", hue="category", alpha=0.8, ax=ax)
+    sns.scatterplot(data=filtered_videos, x="views", y="likes", hue="category", alpha=0.8, ax=ax)
     ax.set_title("Views vs Likes")
     ax.set_xlabel("Views")
     ax.set_ylabel("Likes")
-    ax.legend(title="Category")
+    if chosen_categories:  # a legend needs at least 1 category to show
+        ax.legend(title="Category")
     fig.tight_layout()
     st.pyplot(fig)
     plt.close(fig)
@@ -142,6 +155,42 @@ with line_col:
     st.pyplot(fig)
     plt.close(fig)
     st.caption("**How to read:** Follow the line left to right across the day. Higher dots in the evening (18-22 = 6PM-10PM) show higher average views.")
+
+# LAB 3 - Task 2: 4th chart -> Histogram of video duration
+st.subheader("4. Video Duration Distribution")
+fig, ax = plt.subplots(figsize=(7, 4))
+# histplot groups durations into 12 "bins" (buckets) and counts videos in each; kde=True adds a smooth curve
+sns.histplot(data=videos_df, x="duration_min", bins=12, kde=True, ax=ax)
+ax.set_title("Distribution of Video Duration (Minutes)")
+ax.set_xlabel("Duration (minutes)")
+ax.set_ylabel("Number of Videos")
+fig.tight_layout()
+st.pyplot(fig)
+plt.close(fig)
+st.caption("**How to read:** Each bar counts how many videos fall in that duration range. Taller bar = more videos of that length.")
+
+# LAB 3 - Task 4: 3 evidence-based findings (numbers are calculated live from the data, never typed by hand)
+top_views = category_summary.iloc[0]  # category_summary is sorted by avg_views (highest first)
+top_engagement = category_summary.sort_values("avg_like_rate", ascending=False).iloc[0]
+hourly = videos_df.groupby("upload_hour")["views"].mean()
+evening_avg = hourly[hourly.index >= 18].mean()   # 18-22 = 6PM-10PM
+daytime_avg = hourly[hourly.index < 18].mean()    # 9-15  = 9AM-3PM
+views_likes_corr = videos_df["views"].corr(videos_df["likes"])
+views_duration_corr = videos_df["views"].corr(videos_df["duration_min"])
+
+st.subheader("Key Evidence-Based Findings")
+st.markdown(
+    f"""
+1. **Highest Views:** {top_views['category']} leads with **{top_views['avg_views']:,.0f}** average views
+   (median **{top_views['median_views']:,.0f}**).
+2. **Highest Engagement:** {top_engagement['category']} has the highest average like rate at
+   **{top_engagement['avg_like_rate']:.1f}%**, so fewer views does not mean a less loyal audience.
+3. **Upload Timing & Correlation:** Evening uploads (6PM-10PM) average **{evening_avg:,.0f}** views vs
+   **{daytime_avg:,.0f}** for daytime. Views and likes move together strongly (correlation
+   **{views_likes_corr:+.2f}**), while video length has almost no link to views (**{views_duration_corr:+.2f}**).
+   *These are correlations, not proof that the upload time causes more views.*
+"""
+)
 
 st.divider()
 with st.expander("Lab 3 Exercise: EDA & Visualization Tasks", expanded=True):

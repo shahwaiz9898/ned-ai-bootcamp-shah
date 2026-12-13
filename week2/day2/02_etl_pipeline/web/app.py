@@ -24,6 +24,7 @@ from store_etl import (
     query_city_revenue,
     query_customer_spending,
     query_inactive_customers,
+    query_top_items,
     run_store_etl,
 )
 
@@ -40,22 +41,52 @@ st.caption(
     "Automate clean revenue-by-city reports and spot customers with zero orders without manual Excel edits or double-counting."
 )
 
-# Load untouched raw CSVs from data/raw/
-customers_df = pd.read_csv(RAW_DIR / "customers.csv")
-raw_orders_df = pd.read_csv(RAW_DIR / "orders_raw.csv")
+# Columns the ETL and SQL queries need. Any uploaded CSV must have at least these.
+REQUIRED_CUSTOMER_COLS = ["customer_id", "name", "city", "joined_at"]
+REQUIRED_ORDER_COLS = ["order_id", "customer_id", "item", "amount_pkr"]
+
+# Optional uploads: if you upload a file it is used; otherwise the default file in data/raw/ is used.
+# Uploaded files are only read into memory; data/raw/ is NEVER overwritten.
+st.subheader("1. Choose Your Data")
+up_cust_col, up_ord_col = st.columns(2)
+uploaded_customers = up_cust_col.file_uploader("Upload customers CSV (optional)", type=["csv"], key="up_customers")
+uploaded_orders = up_ord_col.file_uploader("Upload orders CSV (optional)", type=["csv"], key="up_orders")
+
+customers_df = pd.read_csv(uploaded_customers) if uploaded_customers else pd.read_csv(RAW_DIR / "customers.csv")
+raw_orders_df = pd.read_csv(uploaded_orders) if uploaded_orders else pd.read_csv(RAW_DIR / "orders_raw.csv")
+customers_source = uploaded_customers.name if uploaded_customers else "default data/raw/customers.csv"
+orders_source = uploaded_orders.name if uploaded_orders else "default data/raw/orders_raw.csv"
+st.caption(f"Using customers from **{customers_source}** and orders from **{orders_source}**.")
+
+# Check the columns BEFORE running anything, and explain exactly what is missing
+missing_cust = [c for c in REQUIRED_CUSTOMER_COLS if c not in customers_df.columns]
+missing_ord = [c for c in REQUIRED_ORDER_COLS if c not in raw_orders_df.columns]
+if missing_cust or missing_ord:
+    if missing_cust:
+        st.error(f"Customers file is missing columns: {missing_cust}. Required: {REQUIRED_CUSTOMER_COLS}")
+    if missing_ord:
+        st.error(f"Orders file is missing columns: {missing_ord}. Required: {REQUIRED_ORDER_COLS}")
+    st.stop()
+
+# If the chosen files change, forget the old results so we never show numbers from the previous data
+data_signature = (customers_source, len(customers_df), orders_source, len(raw_orders_df))
+if st.session_state.get("data_signature") != data_signature:
+    st.session_state["data_signature"] = data_signature
+    st.session_state.pop("etl_report", None)
+    st.session_state.pop("clean_orders_df", None)
 
 # Preview raw source files before running ETL so students can spot the 2 dirty rows upfront
 with st.expander(
-    f"Preview Raw Files (untouched `data/raw/` — {len(customers_df)} customers, {len(raw_orders_df)} orders)",
+    f"Preview Raw Files ({len(customers_df)} customers, {len(raw_orders_df)} orders)",
     expanded=True,
 ):
     raw_cust_col, raw_ord_col = st.columns(2)
     with raw_cust_col:
-        st.markdown("**`customers.csv` (LEFT table — all 7 customers, notice C06 & C07)**")
-        st.dataframe(customers_df, use_container_width=True, hide_index=True)
+        st.markdown(f"**Customers (LEFT table) — {customers_source}**")
+        st.dataframe(customers_df, width="stretch", hide_index=True)
     with raw_ord_col:
-        st.markdown("**`orders_raw.csv` (RIGHT table — spot duplicate `O101` & `-500` at bottom!)**")
-        st.dataframe(raw_orders_df, use_container_width=True, hide_index=True)
+        st.markdown(f"**Orders (RIGHT table) — {orders_source}** (default file has duplicate `O101` & `-500` at the bottom)")
+        st.dataframe(raw_orders_df, width="stretch", hide_index=True)
 
 # Primary action button: runs Extract -> Transform -> Load into SQLite
 if st.button("Run Repeatable ETL Pipeline", type="primary"):
@@ -87,6 +118,11 @@ if "etl_report" in st.session_state and DB_PATH.exists():
     st.divider()
     st.subheader("Interactive SQLite Explorer (`store.db`)")
 
+    # LAB 4 - Task 1: ONE City dropdown placed ABOVE the views, so it filters ALL 4 SQL queries.
+    # The choice is passed into SQL as a safe parameterized `WHERE c.city = ?`.
+    city_options = ["All"] + sorted(customers_df["city"].unique().tolist())
+    city_choice = st.selectbox("Filter by City (`WHERE c.city = ?`) - applies to every view below", city_options, key="city_filter")
+
     # Use a stateful horizontal radio bar instead of st.tabs so interacting with filters
     # inside a view NEVER resets back to view 1 on Streamlit reruns.
     sql_view = st.radio(
@@ -95,15 +131,16 @@ if "etl_report" in st.session_state and DB_PATH.exists():
             "1. City Revenue (INNER JOIN)",
             "2. Customer Spending (LEFT JOIN + HAVING)",
             "3. Inactive Customers (IS NULL)",
+            "4. Top-Selling Items (GROUP BY item)",  # LAB 4 - Task 2
         ],
         horizontal=True,
         key="sql_explorer_view",
     )
 
     if sql_view == "1. City Revenue (INNER JOIN)":
-        city_df = query_city_revenue(DB_PATH)
-        st.caption("`INNER JOIN` + `GROUP BY c.city`: aggregates clean order count and total PKR revenue per city.")
-        st.dataframe(city_df, use_container_width=True, hide_index=True)
+        city_df = query_city_revenue(DB_PATH, city=city_choice)
+        st.caption(f"`INNER JOIN` + `GROUP BY c.city`: clean order count and total PKR revenue per city (**{city_choice}**).")
+        st.dataframe(city_df, width="stretch", hide_index=True)
 
     elif sql_view == "2. Customer Spending (LEFT JOIN + HAVING)":
         # Horizontal selector passes a safe parameterized value into `HAVING COUNT(o.order_id) >= ?`
@@ -115,24 +152,33 @@ if "etl_report" in st.session_state and DB_PATH.exists():
             key="min_orders_having",
             help="Click 0, 1, 2, or 3 to filter out inactive/single-order customers using SQL HAVING.",
         )
-        spending_df = query_customer_spending(DB_PATH, min_orders=min_orders)
+        spending_df = query_customer_spending(DB_PATH, min_orders=min_orders, city=city_choice)
         st.caption(
-            f"Showing **{len(spending_df)} customer(s)** with at least **{min_orders} order(s)** "
+            f"Showing **{len(spending_df)} customer(s)** in **{city_choice}** with at least **{min_orders} order(s)** "
             "(at `0`, `LEFT JOIN` + `COALESCE` keeps C06 & C07 with `0` spend)."
         )
-        st.dataframe(spending_df, use_container_width=True, hide_index=True)
+        st.dataframe(spending_df, width="stretch", hide_index=True)
+
+    elif sql_view == "4. Top-Selling Items (GROUP BY item)":
+        # LAB 4 - Task 2: which items earned the most money (in the chosen city)
+        top_items_df = query_top_items(DB_PATH, city=city_choice)
+        st.caption(f"`GROUP BY item` + `COUNT(*)` + `SUM(amount_pkr)`: how many times each item sold and its total revenue (**{city_choice}**).")
+        st.dataframe(top_items_df, width="stretch", hide_index=True)
 
     else:
-        inactive_df = query_inactive_customers(DB_PATH)
-        st.caption("`LEFT JOIN ... WHERE o.order_id IS NULL`: finds customers in the LEFT table with zero orders.")
-        st.dataframe(inactive_df, use_container_width=True, hide_index=True)
+        inactive_df = query_inactive_customers(DB_PATH, city=city_choice)
+        st.caption(f"`LEFT JOIN ... WHERE o.order_id IS NULL`: customers with zero orders (**{city_choice}**).")
+        if inactive_df.empty:
+            st.success(f"Every customer in {city_choice} has placed at least one order.")
+        else:
+            st.dataframe(inactive_df, width="stretch", hide_index=True)
 
     # Side-by-side clean orders table and downloadable quality report JSON
     st.divider()
     table_col, report_col = st.columns([2, 1])
     with table_col:
         st.subheader("Clean Orders Loaded into SQLite")
-        st.dataframe(clean_orders_df, use_container_width=True, hide_index=True)
+        st.dataframe(clean_orders_df, width="stretch", hide_index=True)
     with report_col:
         st.subheader("ETL Audit Report")
         st.json(report)
@@ -175,7 +221,7 @@ Follow `week2/day2/02_etl_pipeline/lab4_sql_etl.md` (or extend this web app belo
 #           "FROM orders GROUP BY item ORDER BY revenue_pkr DESC;",
 #           conn,
 #       )
-#   st.dataframe(top_items_df, use_container_width=True, hide_index=True)
+#   st.dataframe(top_items_df, width="stretch", hide_index=True)
 
 # TODO (Lab 4 - Task 3): Save `quality_report.json` to `data/cleaned/quality_report.json` in `store_etl.py`
 # Hint (in store_etl.py):

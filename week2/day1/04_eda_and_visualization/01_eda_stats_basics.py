@@ -139,9 +139,9 @@ def demo_4_correlation() -> None:
 
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
-    # demo_1_descriptive_stats()
-    # demo_2_groupby_summary()
-    # demo_3_value_counts_and_crosstab()
+    demo_1_descriptive_stats()
+    demo_2_groupby_summary()
+    demo_3_value_counts_and_crosstab()
     demo_4_correlation()
 
 

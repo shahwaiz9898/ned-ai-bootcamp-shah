@@ -121,8 +121,8 @@ def demo_3_avoid_silent_data_loss() -> None:
 
 def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
-    # demo_1_profile_and_dedupe()
-    # demo_2_strings_and_types()
+    demo_1_profile_and_dedupe()
+    demo_2_strings_and_types()
     demo_3_avoid_silent_data_loss()
 
 

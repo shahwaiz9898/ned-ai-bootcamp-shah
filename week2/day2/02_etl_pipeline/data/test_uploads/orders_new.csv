@@ -1,0 +1,9 @@
+order_id,customer_id,item,amount_pkr,order_date
+O201,C01,Gaming Mouse,8500,2026-06-01
+O202,C02,Smart Watch,22000,2026-06-03
+O202,C02,Smart Watch,22000,2026-06-03
+O203,C02,Phone Case,1200,2026-06-10
+O204,C03,Smart Watch,21500,2026-06-12
+O205,C04,Bluetooth Speaker,6500,2026-06-15
+O206,C04,Phone Case,1100,2026-06-18
+O207,C01,USB Drive,-300,2026-06-20
