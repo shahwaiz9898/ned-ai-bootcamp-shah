@@ -3,12 +3,19 @@
 Standalone repository for weekly classroom demos, step-by-step student labs, TA starter repos, and instructor guides (aligned with the 13-module curriculum and Microsoft Azure AI-103 certification track).
 
 - **Live Slides (GitHub Pages):** [zafarali110.github.io/ned-ai-bootcamp-slides](https://zafarali110.github.io/ned-ai-bootcamp-slides/) ([Slides Repo](https://github.com/ZafarAli110/ned-ai-bootcamp-slides))
+- **[Portfolio guide for every module](./PORTFOLIO.md)** — Design mini projects and module projects that students can demonstrate, test and explain on GitHub and in interviews.
+- **[Vector Playground](./playground/vectors/README.md)** — Explore vectors, cosine similarity and text features in 10 interactive lessons. Open [index.html](./playground/vectors/index.html) locally in a browser.
 - **Week 1:** [week1/README.md](./week1/README.md)
   - **Day 1 (Saturday, Classes 1 to 3):** [week1/day1/](./week1/day1/) (`01_` through `13_` ordered Python scripts + Labs 1 to 3)
   - **Day 2 (Sunday, Classes 4 & 5):** [week1/day2/README.md](./week1/day2/README.md) (`01_pytest` -> `02_streamlit` -> `03_fastapi` -> `04_sqlite` -> `05_fullstack_inmemory` -> `06_fullstack_db` -> `07_ticket_tracker_reference` -> `08_class5_starter_repo`)
 - **Week 2:** [week2/README.md](./week2/README.md)
   - **Day 1 (Saturday, Classes 1 to 3):** [week2/day1/](./week2/day1/) (`01_numpy` -> `02_pandas` -> `03_data_cleaning` -> `04_eda_and_visualization` + 3 Mini Applications + Labs 1 to 3)
   - **Day 2 (Sunday, Classes 4 & 5):** [week2/day2/](./week2/day2/) (`01_sql_joins` -> `02_etl_pipeline` -> `03_nextwatch_starter` + `CLASS-5-PROJECT-BRIEF.md`)
+
+- **[Week 3 · Machine learning](./week3/README.md)** — [Interactive ML Playground](./playground/ml/index.html) · [Lesson map](./playground/ml/README.md)
+  - **[Day 1 · Saturday](./week3/day1/README.md)** — Chapters 01–04 cover foundations, regression, classification, evaluation, trees and forests.
+  - **[Day 2 · Sunday](./week3/day2/README.md)** — Chapters 05–08 cover feature preparation, pipelines, tuning, K-Means, inference and responsible ML.
+  - **[Module 3 project · DeliveryIQ](./week3/day2/08_deliveryiq_starter/README.md)** — Build and audit a delivery warning app.
 
 ## Installing Python 3 (Windows & macOS)
 

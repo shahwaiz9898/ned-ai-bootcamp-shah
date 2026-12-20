@@ -7,4 +7,6 @@ __pycache__/
 my_labs/
 sample_data/
 outputs/
+artifacts/
+*.joblib
 .DS_Store

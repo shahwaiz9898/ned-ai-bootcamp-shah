@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vector Playground · NED AI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="brand">
+          <svg
+            width="36"
+            height="36"
+            viewBox="0 0 36 36"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect width="36" height="36" rx="11" fill="#6745ee" />
+            <path
+              d="M9 26L25 10M14 10H25V21"
+              stroke="white"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <circle
+              cx="10"
+              cy="25"
+              r="4"
+              fill="#cafb92"
+              stroke="#6745ee"
+              stroke-width="1.5"
+            /></svg
+          >Vector Playground
+        </div>
+        <nav>
+          <button id="chapters" data-icon="list">Chapters</button
+          ><button
+            id="theme"
+            aria-label="Toggle dark mode"
+            data-icon="moon"
+          ></button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="progress"></div>
+      <div id="lesson">
+        <section id="story"></section>
+        <section id="panel">
+          <div class="bar">
+            <strong><i></i><span id="title"></span></strong>
+            <div id="tools"></div>
+          </div>
+          <div id="legend" hidden></div>
+          <div id="plot"></div>
+          <div id="hint"></div>
+        </section>
+      </div>
+      <footer>
+        <button id="prev" data-icon="arrow-left">Previous</button
+        ><button id="next"></button>
+      </footer>
+    </main>
+    <dialog>
+      <div class="bar">
+        <strong id="modalTitle"></strong
+        ><button
+          data-icon="x"
+          aria-label="Close"
+          onclick="this.closest('dialog').close()"
+        ></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+    <script src="vendor/icons.js"></script>
+    <script src="vendor/three.js"></script>
+    <script src="math.js"></script>
+    <script src="sentences.js"></script>
+    <script src="local-model.js"></script>
+    <script src="embeddings.js"></script>
+    <script src="experiments.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
