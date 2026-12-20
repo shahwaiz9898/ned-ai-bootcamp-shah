@@ -215,7 +215,7 @@ def main() -> None:
     # Uncomment ONE demo at a time during class so terminal output stays clear:
     demo_1_decision_tree_flowchart()
     # demo_2_max_depth_check()
-    # demo_3_random_forest_and_model_comparison()
+    demo_3_random_forest_and_model_comparison()
 
 
 if __name__ == "__main__":
